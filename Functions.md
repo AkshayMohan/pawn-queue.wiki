@@ -1,5 +1,5 @@
 # Insertion
-Below are the functions that are used to perform enqueue operation in a queue. Both linear and circular queue share the same functions for insertion and deletion except for [queue_force_enqueue].
+Below are the functions that are used to perform enqueue operation in a queue. Both linear and circular queue share the same functions for insertion and deletion except for [queue_force_enqueue](https://github.com/AkshayMohan/pawn-queue/wiki/Functions#queue_force_enqueue).
 
 ### queue_enqueue
 - **Description**:
